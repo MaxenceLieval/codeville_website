@@ -112,6 +112,28 @@ button:hover {
   text-align: center;
 }
 
+#indice:hover h2,
+#indice:hover p {
+    animation: scintillement 1s infinite alternate;
+}
+
+@keyframes scintillement {
+    0% {
+        text-shadow: 0 0 5px var(--color3),
+                     0 0 10px var(--color3);
+    }
+    50% {
+        text-shadow: 0 0 10px var(--color2),
+                     0 0 20px var(--color3),
+                     0 0 30px var(--color2);
+    }
+    100% {
+        text-shadow: 0 0 5px var(--color3),
+                     0 0 15px var(--color2);
+    }
+}
+
+
 footer{
     padding: 20px;
     background-color: var(--color1);
