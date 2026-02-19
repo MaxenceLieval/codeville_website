@@ -112,8 +112,7 @@ button:hover {
   text-align: center;
 }
 
-#indice:hover h2,
-#indice:hover p {
+#indice:hover p:hover {
     animation: scintillement 1s infinite alternate;
 }
 
