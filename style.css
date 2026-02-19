@@ -12,10 +12,11 @@ html {
 
 :root{
     --color1: #469B9B;
-    --color2: #F06B1D;
+    --color2: #ff9500;
     --color3: #00EFEE;
     --color4: #B06A41;
     --color5: #705546;
+    --color6: #fffb00;
 }
 
 h1, h2, p, a, button {
@@ -100,8 +101,8 @@ button {
 }
 
 button:hover {
-    background-color: var(--color2);
-    padding: 10px 40px;
+    background-color: var(--color6);
+    padding: 40px 40px;
 }
 
 .indice{
